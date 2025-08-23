@@ -1,5 +1,5 @@
 import {Badge} from "@/components/ui";
-import {Star} from "lucide-react";
+import {Star} from "@/components/icons";
 import {ProductControls, type ProductProps} from ".";
 
 export function ProductHeroInfo(props: ProductProps) {

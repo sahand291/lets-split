@@ -1,5 +1,5 @@
-import {Button} from "@/components/ui/button";
-import {ArrowLeft} from "lucide-react";
+import {Button} from "@/components/ui";
+import {ArrowLeft} from "@/components/icons";
 import {ProductHeroInfo, ProductImageGallery} from ".";
 
 const product = {

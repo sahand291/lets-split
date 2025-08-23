@@ -1,10 +1,11 @@
 "use client"
 
 import {useState} from "react";
-import {Heart, Minus, Plus, Share2, ShoppingCart} from "lucide-react";
 
+import {Heart, Minus, Plus, Share2, ShoppingCart} from "@/components/icons";
 import {Button} from "@/components/ui";
-import {ProductProps} from ".";
+
+import {type ProductProps} from ".";
 
 export function ProductControls(props: ProductProps) {
     const { product } = props;
