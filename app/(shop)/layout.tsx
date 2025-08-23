@@ -41,7 +41,13 @@ export default function ShopLayout({
         </div>
       </header>
       <main>{children}</main>
-      <footer>mulecules:between</footer>
+      <footer>
+        <section>
+          <div className="container mx-auto text-center text-muted-foreground">
+            <p>all rights reserved by Let&#39;s Split - 2025</p>
+          </div>
+        </section>
+      </footer>
     </>
   );
 }

@@ -82,9 +82,8 @@ export default function RootLayout({
         <meta name="robots" content="noindex" />
       </Head>
       <body
-        className={`${vazir.variable} ${geistMono.variable} antialiased bg-background min-h-scree scroll-smooth`}
+        className={`${vazir.variable} ${geistMono.variable} antialiased bg-background min-h-screen scroll-smooth`}
       >
-        <h1> yohio </h1>
         {children}
       </body>
     </html>
