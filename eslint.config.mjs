@@ -1,0 +1,39 @@
+import { FlatCompat } from '@eslint/eslintrc'
+import { defineConfig } from 'eslint/config'
+
+const compat = new FlatCompat({
+    // import.meta.dirname is available after Node.js v20.11.0
+    baseDirectory: import.meta.dirname,
+})
+
+export default defineConfig([
+    ...compat.config({
+        extends: ['next', 'next/core-web-vitals', 'next/typescript', 'plugin:prettier/recommended', 'plugin:jsx-a11y/recommended'],
+        plugins: ['prettier', 'jsx-a11y'],
+        rules: {
+            'prettier/prettier': [
+                'error',
+                {
+                    trailingComma: 'all',
+                    semi: false,
+                    tabWidth: 2,
+                    singleQuote: true,
+                    printWidth: 80,
+                    endOfLine: 'auto',
+                    arrowParens: 'always',
+                    plugins: ['prettier-plugin-tailwindcss'],
+                },
+                {
+                    usePrettierrc: false,
+                },
+            ],
+
+        },
+    }),
+    {
+        linterOptions: {
+            noInlineConfig: true,
+        }
+    }
+])
+
