@@ -1,4 +1,4 @@
-import { Star } from '@/components/icons'
+import { Package, Shield, Star, Truck } from '@/components/icons'
 import { Badge } from '@/components/ui'
 
 import { ProductControls, type ProductProps } from '.'
@@ -79,6 +79,36 @@ export function ProductHeroInfo(props: ProductProps) {
         <div className="flex items-center gap-2 text-sm">{productStock}</div>
       </div>
       <ProductControls product={product} />
+
+      <div className="bg-muted space-y-3 rounded-lg p-4">
+        <div className="flex items-center gap-3">
+          <Truck className="text-primary h-5 w-5" />
+          <div>
+            <p className="font-medium">Free shipping on orders over $100</p>
+            <p className="text-muted-foreground text-sm">
+              Standard shipping: 3-5 business days
+            </p>
+          </div>
+        </div>
+        <div className="flex items-center gap-3">
+          <Shield className="text-primary h-5 w-5" />
+          <div>
+            <p className="font-medium">30-day return policy</p>
+            <p className="text-muted-foreground text-sm">
+              Full refund if not satisfied
+            </p>
+          </div>
+        </div>
+        <div className="flex items-center gap-3">
+          <Package className="text-primary h-5 w-5" />
+          <div>
+            <p className="font-medium">1-year warranty</p>
+            <p className="text-muted-foreground text-sm">
+              Covers manufacturing defects
+            </p>
+          </div>
+        </div>
+      </div>
     </div>
   )
 }

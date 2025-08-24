@@ -9,7 +9,7 @@ export default function ShopLayout({
 }: Readonly<{ children: ReactNode }>) {
   return (
     <>
-      <header className="bg-background/80 sticky top-0 border-b backdrop-blur">
+      <header className="bg-background/80 sticky top-0 z-50 border-b backdrop-blur">
         <div className="container mx-auto flex items-center justify-between px-4 py-4">
           <Link href="/">
             <span className="text-2xl font-semibold">🪓⌨️</span>
