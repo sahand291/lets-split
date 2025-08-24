@@ -14,8 +14,10 @@ export function ProductControls(props: ProductProps) {
   return (
     <div className="space-y-4">
       <div className="flex items-center gap-4">
-        <label className="font-medium">تعداد:</label>
-        <div className="flex items-center gap-2 text-sm">
+        <label htmlFor="porduct-quantity" className="font-medium">
+          تعداد:
+        </label>
+        <div id="porduct-quantity" className="flex items-center gap-2 text-sm">
           <Button
             variant="outline"
             size="sm"

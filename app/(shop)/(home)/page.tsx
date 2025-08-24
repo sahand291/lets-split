@@ -1,8 +1,8 @@
-import { HomePageTemplate } from "./components";
+import { HomePageTemplate } from './components'
 export default function HomePage() {
   return (
     <>
       <HomePageTemplate />
     </>
-  );
+  )
 }

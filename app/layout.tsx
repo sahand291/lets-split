@@ -1,6 +1,5 @@
 import type { Metadata } from 'next'
 import localFont from 'next/font/local'
-import { Geist, Geist_Mono } from 'next/font/google'
 import './globals.css'
 import Head from 'next/head'
 
@@ -56,16 +55,6 @@ const vazir = localFont({
   display: 'swap',
 })
 
-const geistSans = Geist({
-  variable: '--font-geist-sans',
-  subsets: ['latin'],
-})
-
-const geistMono = Geist_Mono({
-  variable: '--font-geist-mono',
-  subsets: ['latin'],
-})
-
 export const metadata: Metadata = {
   title: "Let's Split",
   description: "Let's Slplit our keyboards!",
@@ -82,7 +71,7 @@ export default function RootLayout({
         <meta name="robots" content="noindex" />
       </Head>
       <body
-        className={`${vazir.variable} ${geistMono.variable} bg-background min-h-screen scroll-smooth antialiased`}
+        className={`${vazir.variable} bg-background min-h-screen scroll-smooth antialiased`}
       >
         {children}
       </body>
