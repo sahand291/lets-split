@@ -1,7 +1,9 @@
-import {SingleProductPageTemplate} from "./components";
+import { SingleProductPageTemplate } from './components'
 
 export default function SingleProductPage() {
-    return <>
-        <SingleProductPageTemplate/>
+  return (
+    <>
+      <SingleProductPageTemplate />
     </>
+  )
 }

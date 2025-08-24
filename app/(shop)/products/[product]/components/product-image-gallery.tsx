@@ -1,5 +1,3 @@
 export function ProductImageGallery() {
-    return <div>
-        image gallery
-    </div>
+  return <div>image gallery</div>
 }

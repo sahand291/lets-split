@@ -1,10 +1,10 @@
-import Image from "next/image";
+import Image from 'next/image'
 
 export function HeroSection() {
   return (
-    <section className="container mx-auto bg-background text-foreground flex items-center justify-between px-5">
+    <section className="bg-background text-foreground container mx-auto flex items-center justify-between px-5">
       <div>
-        <h1 className="text-4xl font-bold text-foreground mb-2">
+        <h1 className="text-foreground mb-2 text-4xl font-bold">
           کیبورد دوتیکه!
         </h1>
         <p className="text-muted-foreground text-xl">
@@ -22,5 +22,5 @@ export function HeroSection() {
         />
       </div>
     </section>
-  );
+  )
 }

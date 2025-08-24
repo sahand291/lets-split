@@ -1,7 +1,9 @@
-import {ProductHero} from ".";
+import { ProductHero } from '.'
 
 export function SingleProductPageTemplate() {
-    return <>
-    <ProductHero/>
+  return (
+    <>
+      <ProductHero />
     </>
+  )
 }

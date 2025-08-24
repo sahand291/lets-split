@@ -1,14 +1,14 @@
-import { NavLink } from "@/components/mulecules/nav-link";
-import { Button } from "@/components/ui";
-import Link from "next/link";
+import { NavLink } from '@/components/mulecules/nav-link'
+import { Button } from '@/components/ui'
+import Link from 'next/link'
 
 export default function ShopLayout({
   children,
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <>
-      <header className="border-b bg-background/80 backdrop-blur sticky top-0">
-        <div className="container flex items-center justify-between mx-auto px-4 py-4">
+      <header className="bg-background/80 sticky top-0 border-b backdrop-blur">
+        <div className="container mx-auto flex items-center justify-between px-4 py-4">
           <Link href="/">
             <span className="text-2xl font-semibold">🪓⌨️</span>
           </Link>
@@ -43,11 +43,11 @@ export default function ShopLayout({
       <main>{children}</main>
       <footer>
         <section>
-          <div className="container mx-auto text-center text-muted-foreground">
+          <div className="text-muted-foreground container mx-auto text-center">
             <p>all rights reserved by Let&#39;s Split - 2025</p>
           </div>
         </section>
       </footer>
     </>
-  );
+  )
 }

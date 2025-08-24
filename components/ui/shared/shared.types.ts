@@ -1,3 +1,3 @@
 export interface IAsChildProp {
-    asChild?: boolean;
+  asChild?: boolean
 }

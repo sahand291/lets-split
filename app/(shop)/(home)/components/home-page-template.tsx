@@ -1,9 +1,9 @@
-import { HeroSection } from ".";
+import { HeroSection } from '.'
 
 export function HomePageTemplate() {
   return (
     <>
       <HeroSection />
     </>
-  );
+  )
 }
