@@ -1,3 +1,7 @@
 export default function NotFoundPage() {
-  return <div>heysad yokh</div>
+  return (
+    <div>
+      <p>{'sdfsd'}</p>
+    </div>
+  )
 }
