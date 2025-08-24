@@ -21,7 +21,7 @@ export function ProductControls(props: ProductProps) {
           <Button
             variant="outline"
             size="sm"
-            onClick={() => setQuantity(quantity + 1)}
+            onClick={() => setQuantity((prevState: number) => prevState + 1)}
             disabled={quantity >= product.stockCount}
           >
             <Plus className="h-2 w-2" />
@@ -30,7 +30,9 @@ export function ProductControls(props: ProductProps) {
           <Button
             variant="outline"
             size="sm"
-            onClick={() => setQuantity(Math.max(1, quantity - 1))}
+            onClick={() =>
+              setQuantity((prevState: number) => Math.max(1, prevState - 1))
+            }
             disabled={quantity <= 1}
           >
             <Minus className="h-2 w-2" />

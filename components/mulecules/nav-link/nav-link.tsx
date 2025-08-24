@@ -1,8 +1,10 @@
 'use client'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
-import { type NavLinkProps } from '.'
+
 import { cn } from '@/lib/utils'
+
+import { type NavLinkProps } from '.'
 
 export function NavLink({ children, className, ...props }: NavLinkProps) {
   const pathname: string = usePathname()

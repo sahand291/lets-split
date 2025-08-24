@@ -1,5 +1,6 @@
-import { Button } from '@/components/ui'
 import { ArrowLeft } from '@/components/icons'
+import { Button } from '@/components/ui'
+
 import { ProductHeroInfo, ProductImageGallery } from '.'
 
 const product = {

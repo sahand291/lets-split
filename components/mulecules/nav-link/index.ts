@@ -1,5 +1,5 @@
 import { LinkProps } from 'next/link'
-import { PropsWithChildren, ComponentProps } from 'react'
+import { ComponentProps, PropsWithChildren } from 'react'
 
 type NavLinkProps = PropsWithChildren<LinkProps & ComponentProps<'a'>>
 

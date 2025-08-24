@@ -1,5 +1,6 @@
-import { Badge } from '@/components/ui'
 import { Star } from '@/components/icons'
+import { Badge } from '@/components/ui'
+
 import { ProductControls, type ProductProps } from '.'
 
 export function ProductHeroInfo(props: ProductProps) {

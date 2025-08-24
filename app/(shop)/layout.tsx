@@ -1,10 +1,12 @@
-import { NavLink } from '@/components/mulecules/nav-link'
-import { Button } from '@/components/ui'
 import Link from 'next/link'
+import { ReactNode } from 'react'
+
+import { NavLink } from '@/components/mulecules'
+import { Button } from '@/components/ui'
 
 export default function ShopLayout({
   children,
-}: Readonly<{ children: React.ReactNode }>) {
+}: Readonly<{ children: ReactNode }>) {
   return (
     <>
       <header className="bg-background/80 sticky top-0 border-b backdrop-blur">

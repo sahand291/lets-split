@@ -15,7 +15,7 @@ export default defineConfig([
       'plugin:prettier/recommended',
       'plugin:jsx-a11y/recommended',
     ],
-    plugins: ['prettier', 'jsx-a11y'],
+    plugins: ['prettier', 'jsx-a11y', 'simple-import-sort', 'import'],
     rules: {
       'prettier/prettier': [
         'error',
@@ -33,6 +33,17 @@ export default defineConfig([
           usePrettierrc: false,
         },
       ],
+      'import/order': [
+        'error',
+        {
+          groups: [
+            ['builtin', 'external'],
+            'internal',
+            ['parent', 'sibling', 'index'],
+          ],
+          'newlines-between': 'always',
+        },
+      ],
       'react/react-in-jsx-scope': 'off',
       'jsx-a11y/alt-text': 'warn',
       'jsx-a11y/aria-props': 'warn',
@@ -40,6 +51,8 @@ export default defineConfig([
       'jsx-a11y/aria-unsupported-elements': 'warn',
       'jsx-a11y/role-has-required-aria-props': 'warn',
       'jsx-a11y/role-supports-aria-props': 'warn',
+      'simple-import-sort/imports': 'error',
+      'simple-import-sort/exports': 'error',
     },
   }),
   {
