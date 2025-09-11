@@ -16,12 +16,12 @@ const product = {
 
 export function ProductHero() {
   return (
-    <section className="px-4 py-8">
+    <section className="py-8">
       <Button variant="ghost" className="mb-6">
         <span>همه محصولات</span>
         <ArrowLeft className="h-4 w-4" />
       </Button>
-      <div className="container mx-auto grid grid-cols-1 gap-12 lg:grid-cols-2">
+      <div className="container mx-auto grid grid-cols-1 gap-12 px-4 lg:grid-cols-2">
         <ProductImageGallery />
         <ProductHeroInfo product={product} />
       </div>
